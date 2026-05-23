@@ -19,4 +19,4 @@ The Medical Triage Detector is an AI-based healthcare application that predicts 
 ## How to Run
 ```bash
 pip install -r requirements.txt
-streamlit run app.py
+streamlit run app.py# MEDICAL-TRIAGE-DETECTOR
